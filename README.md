@@ -31,13 +31,9 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2611.27327">
-    <img src="https://img.shields.io/badge/arXiv-B31B1B?style=plastic" alt="arXiv" height="28">
-  </a>
+  <a href="https://arxiv.org/abs/2611.27327"><img src="https://img.shields.io/badge/arXiv-2611.27327-B31B1B?style=plastic" alt="arXiv: 2611.27327" height="28"></a>
   &nbsp;
-  <a href="https://youqiang-gui.github.io/EIP/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80-Project%20Page-007EC6?style=plastic" alt="Project Page" height="28">
-  </a>
+  <a href="https://youqiang-gui.github.io/EIP/"><img src="https://img.shields.io/badge/%F0%9F%9A%80-Project%20Page-007EC6?style=plastic" alt="Project Page" height="28"></a>
 </p>
 
 <p align="center">
