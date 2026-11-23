@@ -16,7 +16,7 @@ Open `http://localhost:8001`; forward port 8001 when working over SSH.
 
 ## Edit
 
-- `index.html`: paper title, authors, abstract, contributions, and citation template.
+- `index.html`: paper title, authors, abstract, contributions, and BibTeX citation.
 - `styles.css`: layout, typography, and responsive behavior.
 - `app.js`: page interactions and video playback behavior.
 - `site-config.js`: resource links, videos, posters, and the official BibTeX entry.

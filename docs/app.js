@@ -14,7 +14,7 @@
     return node;
   };
 
-  // Empty publication URLs stay visibly unavailable, without dead # links.
+  // Apply resource links from the page configuration.
   document.querySelectorAll("[data-link]").forEach(link => {
     const url = config.links?.[link.dataset.link];
     if (url) {
@@ -24,11 +24,8 @@
       link.hidden = true;
     }
   });
-  document.getElementById("arxiv-pending").hidden = Boolean(config.links?.arxiv);
   if (config.bibtex) {
     document.getElementById("bibtex-code").textContent = config.bibtex.trim();
-    document.getElementById("citation-draft").hidden = true;
-    document.getElementById("citation-note").textContent = "If you find this work useful, please consider citing our paper.";
   }
 
   const media = [];

@@ -2,7 +2,7 @@
 window.EIP_CONFIG = {
   links: {
     code: "https://github.com/Youqiang-Gui/EIP",
-    arxiv: "", // e.g. https://arxiv.org/abs/your-paper-id
+    arxiv: "https://arxiv.org/abs/2611.27327",
   },
   realDemos: [
     {
@@ -52,6 +52,13 @@ window.EIP_CONFIG = {
       poster: "assets/posters/sim-02-video.jpg?v=d77b0d0d3a99",
     },
   ],
-  // null displays the citation placeholder until publication.
-  bibtex: null,
+  bibtex: `@misc{gui2026embodiedinteractionpolicyunified,
+  title={Embodied Interaction Policy: A Unified Model for Full-Duplex Human-Robot Interaction},
+  author={Youqiang Gui and Yunfei Liu and Lijian Lin and Ye Zhu and Jianan Wang and Cheng Peng and Yu Li},
+  year={2026},
+  eprint={2611.27327},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2611.27327},
+}`,
 };

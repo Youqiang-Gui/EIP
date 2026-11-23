@@ -31,7 +31,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-Coming%20soon-B31B1B?style=plastic" alt="arXiv: Coming soon" height="28">
+  <a href="https://arxiv.org/abs/2611.27327">
+    <img src="https://img.shields.io/badge/arXiv-B31B1B?style=plastic" alt="arXiv" height="28">
+  </a>
   &nbsp;
   <a href="https://youqiang-gui.github.io/EIP/">
     <img src="https://img.shields.io/badge/%F0%9F%9A%80-Project%20Page-007EC6?style=plastic" alt="Project Page" height="28">
@@ -220,7 +222,19 @@ emotion tag. Overrides affect speaking motion only, and silence always uses
 
 ## Citation
 
-The BibTeX entry will be added when the paper is available.
+If you find this work useful, please consider citing our paper:
+
+```bibtex
+@misc{gui2026embodiedinteractionpolicyunified,
+  title={Embodied Interaction Policy: A Unified Model for Full-Duplex Human-Robot Interaction},
+  author={Youqiang Gui and Yunfei Liu and Lijian Lin and Ye Zhu and Jianan Wang and Cheng Peng and Yu Li},
+  year={2026},
+  eprint={2611.27327},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2611.27327},
+}
+```
 
 ## Acknowledgements
 
